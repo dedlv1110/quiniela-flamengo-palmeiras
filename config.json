@@ -1,0 +1,19 @@
+{
+  "min_apuesta": 5.0,
+  "max_ganadores": 3,
+  "porcentajes_1": [
+    100
+  ],
+  "porcentajes_2": [
+    70,
+    30
+  ],
+  "porcentajes_3": [
+    50,
+    30,
+    20
+  ],
+  "resultado": null,
+  "close_at": null,
+  "admin_token": "SECRETO-0412"
+}
